@@ -152,7 +152,7 @@ GROUP BY category;
 
 --# Ventas por turno horario (MORNING, AFTERNOON, EVENING)
 --MORNING (H < 12)
---AFTERNOON (12 < H < 17)
+--AFTERNOON (H entre 12 y 17)
 --EVENING (H>17)
 
 WITH VENTAS_TURNO AS (
